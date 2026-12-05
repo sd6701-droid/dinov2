@@ -161,6 +161,7 @@ class _FrameReader:
 
         import av
 
+
         with av.open(path) as container:
             frames = [fr for fr in container.decode(video=0)]
         if not frames:
